@@ -1,0 +1,24 @@
+# Book settings
+title: SuSiE-rRSS manuscript resources
+author: Haochen Sun
+copyright: "2026"
+only_build_toc_files: true
+
+execute:
+  execute_notebooks: false
+
+repository:
+  url: https://github.com/StatFunGen/rrss-paper
+  path_to_book: ""
+  branch: main
+
+html:
+  use_issues_button: true
+  use_repository_button: true
+  use_edit_page_button: true
+
+# show one level of the table of contents expanded
+sphinx:
+  config:
+    html_theme_options:
+      show_navbar_depth: 2

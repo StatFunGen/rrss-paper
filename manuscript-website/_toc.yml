@@ -1,0 +1,137 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: README
+chapters:
+  - file: Main_Figures/index
+    sections:
+      - file: Main_Figures/Figure_1/index
+        sections:
+          - file: Main_Figures/Figure_1/Figure_1b
+      - file: Main_Figures/Figure_2/index
+        sections:
+          - file: Main_Figures/Figure_2/Figure_2b
+          - file: Main_Figures/Figure_2/Figure_2c
+          - file: Main_Figures/Figure_2/Figure_2d
+          - file: Main_Figures/Figure_2/Figure_2e
+          - file: Main_Figures/Figure_2/Figure_2f
+      - file: Main_Figures/Figure_3/index
+        sections:
+          - file: Main_Figures/Figure_3/Figure_3a
+          - file: Main_Figures/Figure_3/Figure_3b
+          - file: Main_Figures/Figure_3/Figure_3c
+      - file: Main_Figures/Figure_4/index
+        sections:
+          - file: Main_Figures/Figure_4/Figure_4a
+          - file: Main_Figures/Figure_4/Figure_4b
+          - file: Main_Figures/Figure_4/Figure_4c
+          - file: Main_Figures/Figure_4/Figure_4d
+          - file: Main_Figures/Figure_4/Figure_4e
+          - file: Main_Figures/Figure_4/Figure_4f
+      - file: Main_Figures/Figure_5/index
+        sections:
+          - file: Main_Figures/Figure_5/Figure_5a
+          - file: Main_Figures/Figure_5/Figure_5b
+          - file: Main_Figures/Figure_5/Figure_5c
+          - file: Main_Figures/Figure_5/Figure_5d
+          - file: Main_Figures/Figure_5/Figure_5e
+          - file: Main_Figures/Figure_5/Figure_5f
+          - file: Main_Figures/Figure_5/Figure_5g
+          - file: Main_Figures/Figure_5/Figure_5h
+      - file: Main_Figures/Figure_6/index
+        sections:
+          - file: Main_Figures/Figure_6/Figure_6a
+          - file: Main_Figures/Figure_6/Figure_6b
+          - file: Main_Figures/Figure_6/Figure_6c
+          - file: Main_Figures/Figure_6/Figure_6d
+          - file: Main_Figures/Figure_6/Figure_6e
+          - file: Main_Figures/Figure_6/Figure_6f
+          - file: Main_Figures/Figure_6/Figure_6g
+
+  - file: Extended_Data_Figures/index
+    sections:
+      - file: Extended_Data_Figures/Extended_Data_Figure_1/index
+        sections:
+          - file: Extended_Data_Figures/Extended_Data_Figure_1/Extended_Data_Figure_1a_b
+          - file: Extended_Data_Figures/Extended_Data_Figure_1/Extended_Data_Figure_1c_d
+      - file: Extended_Data_Figures/Extended_Data_Figure_2/index
+        sections:
+          - file: Extended_Data_Figures/Extended_Data_Figure_2/Extended_Data_Figure_2
+      - file: Extended_Data_Figures/Extended_Data_Figure_3/index
+        sections:
+          - file: Extended_Data_Figures/Extended_Data_Figure_3/Extended_Data_Figure_3
+
+  - file: Supplementary_Figures/index
+    sections:
+      - file: Supplementary_Figures/Supplementary_Figure_S1/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S1/Figure_S1
+      - file: Supplementary_Figures/Supplementary_Figure_S2/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S2/Figure_S2a_b
+          - file: Supplementary_Figures/Supplementary_Figure_S2/Figure_S2c_e
+      - file: Supplementary_Figures/Supplementary_Figure_S3/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S3/Figure_S3a
+          - file: Supplementary_Figures/Supplementary_Figure_S3/Figure_S3b
+          - file: Supplementary_Figures/Supplementary_Figure_S3/Figure_S3c
+          - file: Supplementary_Figures/Supplementary_Figure_S3/Figure_S3d_e
+          - file: Supplementary_Figures/Supplementary_Figure_S3/Figure_S3f_g
+      - file: Supplementary_Figures/Supplementary_Figure_S4/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S4/Figure_S4
+      - file: Supplementary_Figures/Supplementary_Figure_S5/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S5/Figure_S5a
+          - file: Supplementary_Figures/Supplementary_Figure_S5/Figure_S5b
+      - file: Supplementary_Figures/Supplementary_Figure_S6/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S6/Figure_S6a
+          - file: Supplementary_Figures/Supplementary_Figure_S6/Figure_S6b
+      - file: Supplementary_Figures/Supplementary_Figure_S7/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S7/Figure_S7a
+          - file: Supplementary_Figures/Supplementary_Figure_S7/Figure_S7b_c
+      - file: Supplementary_Figures/Supplementary_Figure_S8/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S8/Figure_S8a
+          - file: Supplementary_Figures/Supplementary_Figure_S8/Figure_S8b
+          - file: Supplementary_Figures/Supplementary_Figure_S8/Figure_S8c
+      - file: Supplementary_Figures/Supplementary_Figure_S9/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S9/Figure_S9a
+          - file: Supplementary_Figures/Supplementary_Figure_S9/Figure_S9b
+          - file: Supplementary_Figures/Supplementary_Figure_S9/Figure_S9c
+          - file: Supplementary_Figures/Supplementary_Figure_S9/Figure_S9d
+          - file: Supplementary_Figures/Supplementary_Figure_S9/Figure_S9e
+      - file: Supplementary_Figures/Supplementary_Figure_S10/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S10/Figure_S10
+      - file: Supplementary_Figures/Supplementary_Figure_S11/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S11/Figure_S11a
+          - file: Supplementary_Figures/Supplementary_Figure_S11/Figure_S11b
+          - file: Supplementary_Figures/Supplementary_Figure_S11/Figure_S11c_d
+          - file: Supplementary_Figures/Supplementary_Figure_S11/Figure_S11e
+      - file: Supplementary_Figures/Supplementary_Figure_S12/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S12/Figure_S12a
+          - file: Supplementary_Figures/Supplementary_Figure_S12/Figure_S12b
+          - file: Supplementary_Figures/Supplementary_Figure_S12/Figure_S12c_d
+      - file: Supplementary_Figures/Supplementary_Figure_S13/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S13/Figure_S13a
+          - file: Supplementary_Figures/Supplementary_Figure_S13/Figure_S13b
+          - file: Supplementary_Figures/Supplementary_Figure_S13/Figure_S13c
+      - file: Supplementary_Figures/Supplementary_Figure_S14/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S14/Figure_S14a_c
+          - file: Supplementary_Figures/Supplementary_Figure_S14/Figure_S14d
+      - file: Supplementary_Figures/Supplementary_Figure_S15/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S15/Figure_S15
+      - file: Supplementary_Figures/Supplementary_Figure_S16/index
+        sections:
+          - file: Supplementary_Figures/Supplementary_Figure_S16/Figure_S16a_b
+          - file: Supplementary_Figures/Supplementary_Figure_S16/Figure_S16c
