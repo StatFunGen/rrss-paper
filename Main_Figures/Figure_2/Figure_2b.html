@@ -1,0 +1,679 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Figure 2b. Fine-mapping with genotype sketches and random subsets &#8212; SuSiE-rRSS manuscript resources</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Main_Figures/Figure_2/Figure_2b';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Figure 2c. Six-method comparison with a B = 500 sketch" href="Figure_2c.html" />
+    <link rel="prev" title="Figure 2" href="index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../README.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">SuSiE-rRSS manuscript resources</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../index.html">Main Figures</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Figure_1/index.html">Figure 1</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_1/Figure_1b.html">Figure 1b. Allele QC benchmark</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 current active has-children"><a class="reference internal" href="index.html">Figure 2</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l3 current active"><a class="current reference internal" href="#">Figure 2b. Fine-mapping with genotype sketches and random subsets</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Figure_2c.html">Figure 2c. Six-method comparison with a B = 500 sketch</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Figure_2d.html">Figure 2d. LD accuracy of genotype sketches</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Figure_2e.html">Figure 2e. Planned sketch dimension</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Figure_2f.html">Figure 2f. Theoretical and empirical LD MSE</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Figure_3/index.html">Figure 3</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_3/Figure_3a.html">Figure 3a. Population mismatch benchmark</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_3/Figure_3b.html">Figure 3b. LD comparisons among references</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_3/Figure_3c.html">Figure 3c. SER fallback and credible set changes</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Figure_4/index.html">Figure 4</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_4/Figure_4a.html">Figure 4a. Estimated versus true ADSP weights</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_4/Figure_4b.html">Figure 4b. Fine-mapping with the estimated LD mixture</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_4/Figure_4c.html">Figure 4c. Estimated versus true AFR weights</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_4/Figure_4d.html">Figure 4d. Fine-mapping with the estimated LD mixture</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_4/Figure_4e.html">Figure 4e. Estimated ADSP weights in GTEx simulations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_4/Figure_4f.html">Figure 4f. Estimated LD mixture in GTEx simulations</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Figure_5/index.html">Figure 5</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_5/Figure_5a.html">Figure 5a. Credible set replication in GTEx eQTLs (49 tissues)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_5/Figure_5b.html">Figure 5b. Variant replication in GTEx eQTLs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_5/Figure_5c.html">Figure 5c. Credible set replication in UK Biobank blood traits (16 traits)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_5/Figure_5d.html">Figure 5d. Variant replication in UK Biobank blood traits</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_5/Figure_5e.html">Figure 5e. Replication in GTEx eQTLs by stratum</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_5/Figure_5f.html">Figure 5f. Replication in UK Biobank blood traits by stratum</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_5/Figure_5g.html">Figure 5g. A UK Biobank locus for high light scatter reticulocyte percentage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_5/Figure_5h.html">Figure 5h. SuSiE-RSS fitting history</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Figure_6/index.html">Figure 6</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_6/Figure_6a.html">Figure 6a. Signal groups and regions shared across AD GWAS datasets</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_6/Figure_6b.html">Figure 6b. Regions with a credible set under SuSiE-RSS and SuSiE-rRSS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_6/Figure_6c.html">Figure 6c. AD GWAS loci</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_6/Figure_6d.html">Figure 6d. AD GWAS loci</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_6/Figure_6e.html">Figure 6e. Multiple credible set frequencies</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_6/Figure_6f.html">Figure 6f. COJO joint support</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Figure_6/Figure_6g.html">Figure 6g. Marginal to joint association evidence</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../Extended_Data_Figures/index.html">Extended Data Figures</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Extended_Data_Figures/Extended_Data_Figure_1/index.html">Extended Data Figure 1</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Extended_Data_Figures/Extended_Data_Figure_1/Extended_Data_Figure_1a_b.html">Extended Data Figure 1a,b. SER fallback thresholds in GTEx simulations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Extended_Data_Figures/Extended_Data_Figure_1/Extended_Data_Figure_1c_d.html">Extended Data Figure 1c,d. SER fallback thresholds in colocalization</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Extended_Data_Figures/Extended_Data_Figure_2/index.html">Extended Data Figure 2</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Extended_Data_Figures/Extended_Data_Figure_2/Extended_Data_Figure_2.html">Extended Data Figure 2. Fine-mapping at APOE across AD GWAS</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Extended_Data_Figures/Extended_Data_Figure_3/index.html">Extended Data Figure 3</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Extended_Data_Figures/Extended_Data_Figure_3/Extended_Data_Figure_3.html">Extended Data Figure 3. Regional catalog of multiple credible sets</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../Supplementary_Figures/index.html">Supplementary Figures</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S1/index.html">Figure S1</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S1/Figure_S1.html">Figure S1. Fine-mapping discrepancies at AD loci</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S2/index.html">Figure S2</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S2/Figure_S2a_b.html">Figure S2a,b. Allele QC benchmark with 1% flips</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S2/Figure_S2c_e.html">Figure S2c-e. Allele QC with SuSiE-RSS and SuSiE-rRSS</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S3/index.html">Figure S3</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S3/Figure_S3a.html">Figure S3a. Correlation and maximum absolute difference of sketch LD</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S3/Figure_S3b.html">Figure S3b. LD accuracy against a small target population</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S3/Figure_S3c.html">Figure S3c. FDR in a small target population</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S3/Figure_S3d_e.html">Figure S3d,e. Fine-mapping with genotype sketches at nh² = 180 and 240</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S3/Figure_S3f_g.html">Figure S3f,g. Six-method comparison at nh² = 180 and 240</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S4/index.html">Figure S4</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S4/Figure_S4.html">Figure S4. Relative signal-to-noise ratio of a specified membership score</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S5/index.html">Figure S5</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S5/Figure_S5a.html">Figure S5a. GWAS-scale simulations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S5/Figure_S5b.html">Figure S5b. Heterogeneous effect sizes</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S6/index.html">Figure S6</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S6/Figure_S6a.html">Figure S6a. LD similarity for full GTEx and its European ancestry subset</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S6/Figure_S6b.html">Figure S6b. Simulations from the GTEx European ancestry subset</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S7/index.html">Figure S7</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S7/Figure_S7a.html">Figure S7a. SER fallback under severe AFR-EUR mismatch</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S7/Figure_S7b_c.html">Figure S7b,c. Power and FDR under matched and cross-population LD</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S8/index.html">Figure S8</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S8/Figure_S8a.html">Figure S8a. LD distance to identity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S8/Figure_S8b.html">Figure S8b. SER fallback with identity LD</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S8/Figure_S8c.html">Figure S8c. Credible set FDR with identity LD</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S9/index.html">Figure S9</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S9/Figure_S9a.html">Figure S9a. Reference mixtures across signal strengths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S9/Figure_S9b.html">Figure S9b. Reference mixtures across signal strengths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S9/Figure_S9c.html">Figure S9c. Estimated LD mixture in GTEx simulations at nh² = 40 and 120</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S9/Figure_S9d.html">Figure S9d. AFR weights with population-specific causal variants</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S9/Figure_S9e.html">Figure S9e. Reference mixtures across signal strengths</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S10/index.html">Figure S10</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S10/Figure_S10.html">Figure S10. Variant PIP agreement across LD references</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S11/index.html">Figure S11</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S11/Figure_S11a.html">Figure S11a. Credible set replication in GTEx eQTLs (49 tissues) with 1000 Genomes LD</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S11/Figure_S11b.html">Figure S11b. Credible set replication in UK Biobank blood traits (16 traits) with 1000 Genomes LD</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S11/Figure_S11c_d.html">Figure S11c,d. UK Biobank loci with imperfect LD</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S11/Figure_S11e.html">Figure S11e. SER fallback ablations</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S12/index.html">Figure S12</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S12/Figure_S12a.html">Figure S12a. SER fallback frequencies across AD GWAS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S12/Figure_S12b.html">Figure S12b. Marginal association support of credible set representatives</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S12/Figure_S12c_d.html">Figure S12c,d. COJO support for credible sets reported only by SuSiE-RSS</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S13/index.html">Figure S13</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S13/Figure_S13a.html">Figure S13a. Cross-study signal sharing excluding APOE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S13/Figure_S13b.html">Figure S13b. Credible set counts in regions with changed composition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S13/Figure_S13c.html">Figure S13c. Additional AD GWAS loci</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S14/index.html">Figure S14</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S14/Figure_S14a_c.html">Figure S14a-c. Reanalysis of the CARMA AD application</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S14/Figure_S14d.html">Figure S14d. ADAM10</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S15/index.html">Figure S15</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S15/Figure_S15.html">Figure S15. LD uncertainty correction in SuSiE-inf</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S16/index.html">Figure S16</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S16/Figure_S16a_b.html">Figure S16a,b. Reproducing RSparsePro with RSS-lambda</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../Supplementary_Figures/Supplementary_Figure_S16/Figure_S16c.html">Figure S16c. Posterior coverage of RSparsePro credible sets</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../../_sources/Main_Figures/Figure_2/Figure_2b.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Figure 2b. Fine-mapping with genotype sketches and random subsets</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="figure-2b-fine-mapping-with-genotype-sketches-and-random-subsets">
+<h1>Figure 2b. Fine-mapping with genotype sketches and random subsets<a class="headerlink" href="#figure-2b-fine-mapping-with-genotype-sketches-and-random-subsets" title="Link to this heading">#</a></h1>
+<p>Power and FDR across sketch dimensions B at nh² = 120, with and without finite reference correction. “All samples” is SuSiE-RSS with full cohort LD.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-r notranslate"><div class="highlight"><pre><span></span><span class="nf">suppressPackageStartupMessages</span><span class="p">(</span><span class="nf">library</span><span class="p">(</span><span class="n">tidyverse</span><span class="p">))</span>
+<span class="n">res</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">readRDS</span><span class="p">(</span><span class="s">"data/Fig2B.Finemap_Sketch_Dim.rds"</span><span class="p">)</span><span class="w"> </span><span class="o">%&gt;%</span>
+<span class="w">  </span><span class="nf">filter</span><span class="p">(</span><span class="n">ncp_num</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="m">120</span><span class="p">)</span><span class="w"> </span><span class="o">%&gt;%</span>
+<span class="w">  </span><span class="nf">mutate</span><span class="p">(</span><span class="n">B</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">factor</span><span class="p">(</span><span class="n">B_stoc</span><span class="p">,</span><span class="w"> </span><span class="n">labels</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s">"B = 500"</span><span class="p">,</span><span class="w"> </span><span class="s">"B = 1k"</span><span class="p">,</span><span class="w"> </span><span class="s">"B = 5k"</span><span class="p">,</span><span class="w"> </span><span class="s">"B = 10k"</span><span class="p">,</span><span class="w"> </span><span class="s">"B = 20k"</span><span class="p">)))</span>
+<span class="n">colors_man</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s">"SuSiE-RSS (In-sample LD)"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"#164B70"</span><span class="p">,</span><span class="w"> </span><span class="s">"SuSiE-rRSS (sketch)"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"#B24745"</span><span class="p">,</span><span class="w"> </span><span class="s">"SuSiE-rRSS (subset)"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"#CA705E"</span><span class="p">,</span>
+<span class="w">                </span><span class="s">"SuSiE-RSS (sketch)"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"#0072B2"</span><span class="p">,</span><span class="w"> </span><span class="s">"SuSiE-RSS (subset)"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"#56B4E9"</span><span class="p">)</span>
+<span class="n">labels_man</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s">"SuSiE-RSS (In-sample LD)"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"SuSiE-RSS, all samples"</span><span class="p">,</span><span class="w"> </span><span class="s">"SuSiE-rRSS (sketch)"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"SuSiE-rRSS, sketch"</span><span class="p">,</span>
+<span class="w">                </span><span class="s">"SuSiE-rRSS (subset)"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"SuSiE-rRSS, subset"</span><span class="p">,</span><span class="w"> </span><span class="s">"SuSiE-RSS (sketch)"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"SuSiE-RSS, sketch"</span><span class="p">,</span>
+<span class="w">                </span><span class="s">"SuSiE-RSS (subset)"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"SuSiE-RSS, subset"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-r notranslate"><div class="highlight"><pre><span></span><span class="n">bar_plot</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="n">res</span><span class="p">,</span><span class="w"> </span><span class="n">metric</span><span class="p">,</span><span class="w"> </span><span class="n">y_lab</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nf">ggplot</span><span class="p">(</span><span class="n">res</span><span class="p">,</span><span class="w"> </span><span class="nf">aes</span><span class="p">(</span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">varnum</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">.data</span><span class="p">[[</span><span class="n">metric</span><span class="p">]],</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">method</span><span class="p">))</span><span class="w"> </span><span class="o">+</span>
+<span class="w">    </span><span class="nf">geom_col</span><span class="p">(</span><span class="n">position</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">position_dodge</span><span class="p">(</span><span class="n">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">0.8</span><span class="p">),</span><span class="w"> </span><span class="n">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">0.7</span><span class="p">)</span><span class="w"> </span><span class="o">+</span>
+<span class="w">    </span><span class="nf">geom_errorbar</span><span class="p">(</span><span class="nf">aes</span><span class="p">(</span><span class="n">ymin</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">.data</span><span class="p">[[</span><span class="nf">paste0</span><span class="p">(</span><span class="n">metric</span><span class="p">,</span><span class="w"> </span><span class="s">"_lo"</span><span class="p">)]],</span><span class="w"> </span><span class="n">ymax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">.data</span><span class="p">[[</span><span class="nf">paste0</span><span class="p">(</span><span class="n">metric</span><span class="p">,</span><span class="w"> </span><span class="s">"_hi"</span><span class="p">)]]),</span>
+<span class="w">                  </span><span class="n">position</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">position_dodge</span><span class="p">(</span><span class="n">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">0.8</span><span class="p">),</span><span class="w"> </span><span class="n">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">0.25</span><span class="p">,</span><span class="w"> </span><span class="n">linewidth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">0.4</span><span class="p">,</span><span class="w"> </span><span class="n">colour</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"grey20"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span>
+<span class="w">    </span><span class="nf">scale_fill_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">colors_man</span><span class="p">,</span><span class="w"> </span><span class="n">labels</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">labels_man</span><span class="p">)</span><span class="w"> </span><span class="o">+</span>
+<span class="w">    </span><span class="nf">labs</span><span class="p">(</span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"Number of causal variants"</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">y_lab</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">NULL</span><span class="p">)</span><span class="w"> </span><span class="o">+</span>
+<span class="w">    </span><span class="nf">theme_classic</span><span class="p">(</span><span class="n">base_size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">14</span><span class="p">)</span><span class="w"> </span><span class="o">+</span>
+<span class="w">    </span><span class="nf">theme</span><span class="p">(</span><span class="n">legend.position</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"bottom"</span><span class="p">,</span><span class="w"> </span><span class="n">strip.background</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">element_blank</span><span class="p">(),</span>
+<span class="w">          </span><span class="n">strip.text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">element_text</span><span class="p">(</span><span class="n">face</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"bold"</span><span class="p">),</span><span class="w"> </span><span class="n">plot.title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">element_text</span><span class="p">(</span><span class="n">hjust</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">0.5</span><span class="p">,</span><span class="w"> </span><span class="n">face</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"bold"</span><span class="p">))</span><span class="w"> </span><span class="o">+</span>
+<span class="w">    </span><span class="nf">guides</span><span class="p">(</span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">guide_legend</span><span class="p">(</span><span class="n">nrow</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">2</span><span class="p">))</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-r notranslate"><div class="highlight"><pre><span></span><span class="n">p_power</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">bar_plot</span><span class="p">(</span><span class="n">res</span><span class="p">,</span><span class="w"> </span><span class="s">"power"</span><span class="p">,</span><span class="w"> </span><span class="s">"Power"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">facet_wrap</span><span class="p">(</span><span class="o">~</span><span class="w"> </span><span class="n">B</span><span class="p">,</span><span class="w"> </span><span class="n">nrow</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">1</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">coord_cartesian</span><span class="p">(</span><span class="n">ylim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="m">0</span><span class="p">,</span><span class="w"> </span><span class="m">1</span><span class="p">))</span>
+<span class="nf">options</span><span class="p">(</span><span class="n">repr.plot.width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">13</span><span class="p">,</span><span class="w"> </span><span class="n">repr.plot.height</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">4.5</span><span class="p">)</span>
+<span class="n">p_power</span>
+<span class="nf">ggsave</span><span class="p">(</span><span class="s">"figures/Figure_2b_power.pdf"</span><span class="p">,</span><span class="w"> </span><span class="n">p_power</span><span class="p">,</span><span class="w"> </span><span class="n">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">13</span><span class="p">,</span><span class="w"> </span><span class="n">height</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">4.5</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<a class="reference internal image-reference" href="../../_images/edf4e9e1bb554f1ab894be429647d0107b48b97fb4f5ff5bf221fa1c5119c7c1.png"><img alt="../../_images/edf4e9e1bb554f1ab894be429647d0107b48b97fb4f5ff5bf221fa1c5119c7c1.png" src="../../_images/edf4e9e1bb554f1ab894be429647d0107b48b97fb4f5ff5bf221fa1c5119c7c1.png" style="width: 780px; height: 270px;" />
+</a>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-r notranslate"><div class="highlight"><pre><span></span><span class="n">p_fdr</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">bar_plot</span><span class="p">(</span><span class="n">res</span><span class="p">,</span><span class="w"> </span><span class="s">"FDR"</span><span class="p">,</span><span class="w"> </span><span class="s">"FDR"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nf">facet_wrap</span><span class="p">(</span><span class="o">~</span><span class="w"> </span><span class="n">B</span><span class="p">,</span><span class="w"> </span><span class="n">nrow</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">1</span><span class="p">)</span><span class="w"> </span><span class="o">+</span>
+<span class="w">  </span><span class="nf">geom_hline</span><span class="p">(</span><span class="n">yintercept</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">0.05</span><span class="p">,</span><span class="w"> </span><span class="n">colour</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"red"</span><span class="p">,</span><span class="w"> </span><span class="n">linetype</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"dashed"</span><span class="p">)</span>
+<span class="n">p_fdr</span>
+<span class="nf">ggsave</span><span class="p">(</span><span class="s">"figures/Figure_2b_fdr.pdf"</span><span class="p">,</span><span class="w"> </span><span class="n">p_fdr</span><span class="p">,</span><span class="w"> </span><span class="n">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">13</span><span class="p">,</span><span class="w"> </span><span class="n">height</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">4.5</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<a class="reference internal image-reference" href="../../_images/0942285ef32d642a769328d9bd0e9e44d07fad1d9cb5c9b2b8e44aa81f9dd7a8.png"><img alt="../../_images/0942285ef32d642a769328d9bd0e9e44d07fad1d9cb5c9b2b8e44aa81f9dd7a8.png" src="../../_images/0942285ef32d642a769328d9bd0e9e44d07fad1d9cb5c9b2b8e44aa81f9dd7a8.png" style="width: 780px; height: 270px;" />
+</a>
+</div>
+</div>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "r"
+        },
+        kernelOptions: {
+            name: "ir",
+            path: "./Main_Figures/Figure_2"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'ir'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="index.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Figure 2</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="Figure_2c.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Figure 2c. Six-method comparison with a B = 500 sketch</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Haochen Sun
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
